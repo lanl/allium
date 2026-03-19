@@ -55,7 +55,7 @@ Both fixed-point iteration and Krylov-based solvers are available.
 `green` is a variant of `scallion` that uses the Second Moment Method (SMM) to solve the equations of thermal radiative transfer. Where `scallion` evolves the intensity and material temperature, `green` evolves the intensity, low-order moments, and material temperature. This subtle difference motivated separating the two sets of methods into separate drivers. `green` is intended to parallel `scallion` and is thus compatible with all inputs to `scallion`. 
 
 ### ramp 
-`ramp` is simplification of `green` which only solves the low-order system (e.g. radiation diffusion). 
+`ramp` is a simplification of `green` which only solves the low-order system (e.g. radiation diffusion). 
 
 ## Scripts
 Post-processing scripts are provided in `scripts/`
