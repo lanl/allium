@@ -175,7 +175,7 @@ smm = {
 	}
 }
 
-teton = {
+inexact = {
 	type = "inexact newton", 
 	nonlinear_solver = {
 		type = "fp", 

@@ -159,7 +159,7 @@ smm = {
 	energy_balance_solver = energy_balance_solver
 }
 
-teton = {
+inexact = {
 	type = "inexact newton", 
 	nonlinear_solver = {
 		type = "fp", 
