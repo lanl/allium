@@ -99,7 +99,7 @@ An example build script is provided in [scripts/darwin/build.sh](scripts/darwin/
 
 # Release 
 * [GPL 2.0 license](LICENSE.md)
-* LANL code designation: O5022
+* LANL code designation: O5168
 * This project includes code adapted from [AnalyticMGOpac](https://github.com/LLNL/AnalyticMGOpac) Copyright (c) 2024 Lawrence Livermore National Laboratory licensed under the [MIT license](THIRD_PARTY_LICENSES.md) 
 
 © 2026. Triad National Security, LLC. All rights reserved.
